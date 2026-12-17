@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d0d">
+<meta name="description" content="暗号解読・論理推理・記憶・観察力に挑む、架空の高難易度選抜試験 BLACK FILE。全6ミッション、制限時間つき。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BLACK FILE">
+<meta property="og:title" content="BLACK FILE — 別班選抜試験">
+<meta property="og:description" content="あなたは全6試験を突破できるか。暗号解読・論理推理・記憶・観察力に挑め。">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BLACK FILE — 別班選抜試験">
+<meta name="twitter:description" content="あなたは全6試験を突破できるか。架空の高難易度選抜シミュレーション。">
+<title>BLACK FILE — 別班選抜試験</title>
+<style>
+:root{--bg:#090d0d;--panel:#111918;--panel2:#17211f;--line:#2a3934;--text:#e8eee9;--muted:#8e9c94;--green:#9bc6a4;--amber:#d8b77b;--red:#d77c72;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1b2b25 0,#090d0d 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}.shell{width:min(920px,100%);margin:auto;padding:22px 18px 64px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 0 16px;gap:12px}.brand{font:700 13px var(--mono);letter-spacing:.22em;color:var(--green)}.status{font:11px var(--mono);color:var(--muted);letter-spacing:.12em}.hero{padding:70px 0 38px;text-align:center}.eyebrow{font:12px var(--mono);letter-spacing:.28em;color:var(--amber)}h1{font:800 clamp(38px,8vw,72px)/1.02 var(--mono);letter-spacing:.08em;margin:18px 0 12px}.subtitle{color:#b4c0b8;letter-spacing:.12em;font-size:13px}.rule{width:54px;height:2px;background:var(--green);margin:26px auto}.intro{max-width:610px;margin:0 auto;color:#a9b5ad;line-height:1.9;font-size:14px}.warning{margin:25px auto 0;padding:12px 14px;border:1px solid #554b35;color:#c9b88f;max-width:540px;font:11px/1.7 var(--mono);letter-spacing:.04em}.primary,.secondary,.ghost{border:1px solid var(--green);padding:14px 22px;background:var(--green);color:#0a110d;font-weight:800;letter-spacing:.12em;transition:.18s}.primary:hover{background:#c1dfc7;transform:translateY(-1px)}.secondary{background:transparent;color:var(--green)}.secondary:hover,.ghost:hover{background:#1a2b23}.ghost{background:transparent;color:var(--muted);border-color:var(--line);padding:10px 14px;font-size:12px}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px}.meta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:640px;margin:35px auto 0}.meta{border:1px solid var(--line);padding:14px 8px;background:#0d1412}.meta b{display:block;font:700 19px var(--mono);color:var(--green)}.meta span{display:block;color:var(--muted);font-size:10px;letter-spacing:.1em;margin-top:5px}
+.hidden{display:none!important}.screen{animation:appear .3s ease}@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.progress-wrap{margin:24px 0 20px}.progress-label{display:flex;justify-content:space-between;color:var(--muted);font:11px var(--mono);margin-bottom:8px}.progress{height:4px;background:#1e2925}.progress>i{display:block;height:100%;background:var(--green);width:0;transition:width .25s}
+.mission-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin:28px 0 18px}.tag{font:11px var(--mono);letter-spacing:.18em;color:var(--amber)}h2{font-size:clamp(22px,5vw,32px);margin:8px 0 0;letter-spacing:.04em}.timer{font:700 24px var(--mono);color:var(--green);white-space:nowrap}.timer.low{color:var(--red)}.card{border:1px solid var(--line);background:linear-gradient(145deg,#121b18,#0e1513);padding:clamp(18px,4vw,30px);margin:16px 0}.brief{color:#b6c2ba;line-height:1.85;font-size:14px}.data{margin:20px 0;padding:18px;border:1px dashed #43554a;background:#0a100e;text-align:center;font:700 clamp(21px,5vw,32px) var(--mono);letter-spacing:.12em;line-height:1.8;overflow-wrap:anywhere}.data.small{font-size:clamp(16px,4vw,22px);letter-spacing:.08em}.answer-row{display:flex;gap:10px;margin-top:20px}.answer-row input{min-width:0;flex:1;background:#080e0c;border:1px solid #46574c;color:var(--text);padding:14px 15px;outline:none}.answer-row input:focus{border-color:var(--green);box-shadow:0 0 0 2px #9bc6a422}.answer-row button{min-width:112px}.feedback{min-height:26px;margin-top:12px;font-size:13px;color:var(--amber)}.hint{margin-top:12px;color:#b8a77d;font-size:13px;line-height:1.7;border-left:2px solid var(--amber);padding:8px 12px;background:#1c1911}.bottom-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;flex-wrap:wrap}.note{color:var(--muted);font-size:11px;line-height:1.6}.memory-box{font:800 34px var(--mono);letter-spacing:.24em;color:var(--green);padding:30px 10px;text-align:center}.memory-count{font:12px var(--mono);color:var(--amber);text-align:center}
+.result-title{text-align:center;padding:38px 0 16px}.rank{font:800 clamp(35px,9vw,64px) var(--mono);color:var(--green);margin:15px 0}.score{font:700 42px var(--mono)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:22px 0}.stat{padding:16px 8px;border:1px solid var(--line);text-align:center;background:#0e1512}.stat strong{display:block;font:700 22px var(--mono);color:var(--green)}.stat span{font-size:10px;color:var(--muted);letter-spacing:.1em}.review{border-top:1px solid var(--line);margin-top:24px}.review-row{display:flex;justify-content:space-between;gap:12px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:13px}.ok{color:var(--green)}.ng{color:var(--red)}footer{border-top:1px solid var(--line);margin-top:55px;padding-top:16px;display:flex;justify-content:space-between;gap:12px;color:#64736a;font:10px var(--mono);letter-spacing:.06em}
+@media(max-width:560px){.shell{padding:14px 14px 40px}.hero{padding:52px 0 25px}.meta-grid{gap:6px}.meta{padding:12px 4px}.meta b{font-size:16px}.answer-row{flex-direction:column}.answer-row button{width:100%}.mission-head{margin-top:20px}.stats{gap:6px}.stat{padding:13px 4px}.stat strong{font-size:18px}footer{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="top"><div class="brand">BLACK FILE <span style="color:#65776b">/</span> SELECTION</div><div class="status" id="topStatus">CLASSIFIED SIMULATION</div></header>
+
+<section id="intro" class="screen">
+ <div class="hero">
+  <div class="eyebrow">SPECIAL ASSESSMENT PROGRAM</div>
+  <h1>BLACK FILE</h1>
+  <div class="subtitle">別班選抜試験 — 第零号記録</div><div class="rule"></div>
+  <p class="intro">これは、観察・推理・暗号解読・記憶・分析力を測る選抜シミュレーションである。<br>与えられる情報だけを使い、すべての課題に回答せよ。<br>焦って答えるな。ただし、時間も評価対象だ。</p>
+  <div class="warning">注意：本コンテンツは完全なフィクションです。実在の組織・試験・機密情報とは関係ありません。</div>
+  <div class="actions"><button class="primary" id="startBtn">選抜試験を開始する　→</button></div>
+  <div class="meta-grid"><div class="meta"><b>06</b><span>MISSIONS</span></div><div class="meta"><b>12:00</b><span>TIME LIMIT / EACH</span></div><div class="meta"><b>01</b><span>FINAL EVALUATION</span></div></div>
+ </div>
+</section>
+
+<section id="game" class="screen hidden">
+ <div class="progress-wrap"><div class="progress-label"><span id="progressText">MISSION 01 / 06</span><span id="totalClock">TOTAL 00:00</span></div><div class="progress"><i id="progressBar"></i></div></div>
+ <div class="mission-head"><div><div class="tag" id="missionTag">01 — PATTERN ANALYSIS</div><h2 id="missionTitle">数列の規則を特定せよ</h2></div><div class="timer" id="timer">12:00</div></div>
+ <div class="card">
+  <p class="brief" id="brief"></p>
+  <div id="challenge"></div>
+  <div class="answer-row"><input id="answer" type="text" autocomplete="off" spellcheck="false" aria-label="回答を入力"><button class="primary" id="submitBtn">回答を送信</button></div>
+  <div class="feedback" id="feedback" aria-live="polite"></div>
+  <div id="hintBox" class="hint hidden"></div>
+  <div class="bottom-row"><button class="ghost" id="hintBtn">ヒントを確認（減点あり）</button><span class="note" id="attemptNote">回答は何度でも可能。時間切れで次の課題へ進む。</span></div>
+ </div>
+</section>
+
+<section id="result" class="screen hidden">
+ <div class="result-title"><div class="eyebrow">ASSESSMENT COMPLETE</div><h2>選抜試験 終了</h2><div class="rank" id="rank">ANALYST</div><div class="score"><span id="score">0</span><small style="font-size:16px;color:var(--muted)"> / 100</small></div><p class="brief" id="rankText"></p></div>
+ <div class="stats"><div class="stat"><strong id="correctStat">0/6</strong><span>正答数</span></div><div class="stat"><strong id="timeStat">00:00</strong><span>所要時間</span></div><div class="stat"><strong id="hintStat">0</strong><span>ヒント使用</span></div></div>
+ <div class="review"><div class="tag" style="padding:15px 0 4px">MISSION LOG</div><div id="reviewRows"></div></div>
+ <div class="actions"><button class="primary" id="retryBtn">もう一度受験する</button></div>
+</section>
+<footer><span>BLACK FILE // FICTIONAL TRAINING SYSTEM</span><span>LOCAL SESSION — NO DATA TRANSMITTED</span></footer>
+</main>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const missions=[
+ {tag:'01 — PATTERN ANALYSIS',title:'数列の規則を特定せよ',brief:'次の数列には、ひとつの単純な規則が一貫して適用されている。規則を見抜き、最後の数を入力せよ。',view:'3　→　8　→　18　→　38　→　78　→　？',answer:['158'],hint:'ひとつ前の数に同じ操作をして、次の数を作っている。足し算だけではない。',explain:'各項を2倍して2を足す。78 × 2 + 2 = 158。'},
+ {tag:'02 — LOGICAL DEDUCTION',title:'4名の行動順を確定せよ',brief:'4名 A・B・C・D が1番から4番の順に部屋へ入った。以下の条件をすべて満たすとき、2番目に入った人物を答えよ。',view:'条件 1｜BはDの直後に入った。<br>条件 2｜AはCより先に入った。<br>条件 3｜Cは4番目ではない。<br>条件 4｜Dは1番目ではない。',answer:['C'],hint:'BとDは連続した一組。Dを1番目には置けない。Dを2番目に置くと、残りの条件は成立するか？',explain:'D=2、B=3とすると、AとCは1・4番目になるがCは4番目不可。よってD=3、B=4。残る1・2番目はA→C。2番目はC。'},
+ {tag:'03 — CIPHER DECODING',title:'座標暗号を解読せよ',brief:'下の表は暗号解読用の対応表である。「行-列」の順で座標を読み、暗号文を英単語に直せ。回答は英大文字で入力すること。',view:'<div style="font-size:13px;letter-spacing:.05em;margin-bottom:12px;color:#aab8ae">対応表（行 × 列）</div><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:5px;max-width:370px;margin:0 auto 18px"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span><span>I</span><span>K</span><span>L</span><span>M</span><span>N</span><span>O</span><span>P</span><span>Q</span><span>R</span><span>S</span><span>T</span><span>U</span><span>V</span><span>W</span><span>X</span><span>Y</span><span>Z</span></div><div style="font-size:12px;color:#aab8ae">暗号文</div><div style="font-size:24px;margin-top:7px">33　34　42　44　23</div>',answer:['NORTH'],hint:'最初の座標「33」は、3行目・3列目。表の中の文字に置き換えていく。',explain:'33=N、34=O、42=R、44=T、23=H。答えは NORTH。'},
+ {tag:'04 — VISUAL INSPECTION',title:'記録内の痕跡を数えよ',brief:'以下は転記された識別コードである。アルファベットの大文字「A」が何個含まれているか、数字だけで回答せよ。似た形の数字や他の文字に注意。',view:'<div class="data small">A7B3A9C1A4D8A2F6A5A0</div>',answer:['6'],hint:'左から一文字ずつ、Aが出るたびに数える。数字の4や他の文字は含めない。',explain:'Aはコード内に計6個。'},
+ {tag:'05 — MEMORY RETENTION',title:'短期記憶を検証せよ',brief:'表示される8桁の識別番号を記憶せよ。表示時間終了後、番号を入力する。メモは禁止という設定だ。',view:'<div class="memory-box" id="memoryDigits">73916428</div><div class="memory-count" id="memoryCount">表示中 — あと 8 秒</div>',answer:['73916428'],hint:'数字を2桁ずつのまとまりに分けて覚えると整理しやすい。',explain:'表示された番号は 73916428。',memory:true},
+ {tag:'06 — FINAL SYNTHESIS',title:'最終照合コードを導け',brief:'最終課題。これまでの試験記録を使う。第1課題の答えから百の位と一の位を取り出し、第2課題の答え（A=1、B=2、C=3、D=4）を中央に置く。3桁のコードを入力せよ。',view:'<div class="data small">第1課題：数列の最終値<br>第2課題：2番目の人物</div><div class="note" style="text-align:center">百の位 — 人物番号 — 一の位</div>',answer:['1338','138'],hint:'第1課題の答えは158。百の位は1、一の位は8。第2課題はCなので3。',explain:'百の位1・Cの番号3・一の位8。答えは138。',accept:['138']}
+];
+let idx=0,remaining=720,totalElapsed=0,timerId=null,totalId=null,memoryId=null,memorySeconds=8,hints=0,results=[],startedAt=0,missionStarted=0,locked=false,buttonAction='submit';
+const norm=s=>String(s).trim().toUpperCase().replace(/\s+/g,'');
+function show(id){['intro','game','result'].forEach(x=>$(x).classList.toggle('hidden',x!==id));}
+function fmt(s){s=Math.max(0,Math.floor(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function begin(){clearInterval(totalId);idx=0;hints=0;results=[];totalElapsed=0;startedAt=Date.now();$('totalClock').textContent='TOTAL 00:00';totalId=setInterval(()=>$('totalClock').textContent='TOTAL '+fmt((Date.now()-startedAt)/1000),1000);$('topStatus').textContent='SESSION ACTIVE';show('game');loadMission()}
+function loadMission(){
+ buttonAction='submit';$('submitBtn').textContent='回答を送信';
+ clearInterval(timerId);clearInterval(memoryId);locked=false;remaining=720;missionStarted=Date.now();
+ const m=missions[idx];$('progressText').textContent=`MISSION ${String(idx+1).padStart(2,'0')} / 06`;$('progressBar').style.width=(idx/6*100)+'%';
+ $('missionTag').textContent=m.tag;$('missionTitle').textContent=m.title;$('brief').textContent=m.brief;$('challenge').innerHTML=m.view;
+ if(idx===2){$('challenge').querySelectorAll('span').forEach(s=>{s.style.cssText='border:1px solid #35473c;padding:9px 0;background:#101916;color:#dce7df;text-align:center;font:600 17px var(--mono)'})}
+ $('answer').value='';$('answer').disabled=false;$('submitBtn').disabled=false;$('feedback').textContent='';$('hintBox').classList.add('hidden');$('hintBtn').disabled=false;$('hintBtn').textContent='ヒントを確認（減点あり）';
+ $('timer').textContent='12:00';$('timer').classList.remove('low');$('attemptNote').textContent=m.memory?'番号の表示終了後に回答欄が有効になる。':'回答は何度でも可能。時間切れで次の課題へ進む。';
+ if(m.memory){$('answer').disabled=true;$('submitBtn').disabled=true;memorySeconds=8;$('memoryCount').textContent='表示中 — あと 8 秒';memoryId=setInterval(()=>{memorySeconds--;$('memoryCount').textContent=memorySeconds>0?`表示中 — あと ${memorySeconds} 秒`:'表示終了 — 番号を入力';if(memorySeconds<=0){clearInterval(memoryId);$('memoryDigits').textContent='記録を非表示';$('answer').disabled=false;$('submitBtn').disabled=false;$('answer').focus()}},1000)}
+ timerId=setInterval(()=>{remaining--;$('timer').textContent=fmt(remaining);$('timer').classList.toggle('low',remaining<=60);if(remaining<=0){clearInterval(timerId);finishMission(false,true)}},1000);
+}
+function submit(){if(locked)return;const m=missions[idx],v=norm($('answer').value);if(!v){$('feedback').textContent='回答を入力してください。';return}
+ const valid=(m.accept||m.answer).map(norm).includes(v);
+ if(valid){finishMission(true,false)}else{$('feedback').textContent='不一致。条件と記録を再確認せよ。';$('feedback').style.color='var(--red)';$('answer').select()}}
+function finishMission(correct,timeout){if(locked)return;locked=true;clearInterval(timerId);clearInterval(memoryId);const m=missions[idx];const elapsed=Math.min(720,Math.round((Date.now()-missionStarted)/1000));results.push({title:m.title,correct,timeout,hint:!!m.hinted,elapsed,answer:m.answer[0],explain:m.explain});$('answer').disabled=true;$('submitBtn').disabled=true;$('hintBtn').disabled=true;$('feedback').style.color=correct?'var(--green)':'var(--red)';$('feedback').textContent=correct?'認証成功。次の課題へ進む。':timeout?'時間超過。課題を記録した。':'不正解。正解記録を保存した。';$('hintBox').classList.remove('hidden');$('hintBox').textContent='解析記録：'+m.explain;$('submitBtn').textContent=idx===5?'評価を確定':'次の課題へ';$('submitBtn').disabled=false;buttonAction='next'}
+function nextMission(){idx++;if(idx>=missions.length){endGame();return}loadMission()}
+function useHint(){const m=missions[idx];if(locked||m.hinted)return;m.hinted=true;hints++;$('hintBox').classList.remove('hidden');$('hintBox').textContent='ヒント：'+m.hint;$('hintBtn').disabled=true;$('hintBtn').textContent='ヒント使用済み（減点対象）'}
+function endGame(){clearInterval(timerId);clearInterval(memoryId);clearInterval(totalId);totalElapsed=Math.round((Date.now()-startedAt)/1000);const correct=results.filter(r=>r.correct).length;let score=Math.round(correct/6*100);score=Math.max(0,score-hints*4);const rank=score>=95?'S — 特別選抜':score>=80?'A — 上級分析官':score>=65?'B — 作戦補佐':score>=45?'C — 情報要員':'D — 再審査';const text=score>=95?'極めて高い分析精度を確認。全課題を通じて安定した判断を示した。':score>=80?'優れた判断力を確認。複数領域で高い適性を示した。':score>=65?'基礎能力は十分。精度と時間配分に改善の余地がある。':score>=45?'一部の課題で適性を確認。情報整理の訓練を推奨する。':'今回の基準には未到達。焦らず、根拠を整理する力を鍛えて再挑戦せよ。';$('score').textContent=score;$('rank').textContent=rank;$('rankText').textContent=text;$('correctStat').textContent=correct+'/6';$('timeStat').textContent=fmt(totalElapsed);$('hintStat').textContent=hints;$('reviewRows').innerHTML=results.map((r,i)=>`<div class="review-row"><span>${String(i+1).padStart(2,'0')}　${r.title}<br><small style="color:var(--muted)">正解：${r.answer} ／ ${r.explain}</small></span><strong class="${r.correct?'ok':'ng'}">${r.correct?'PASS':'FAIL'}</strong></div>`).join('');$('progressBar').style.width='100%';$('topStatus').textContent='SESSION COMPLETE';show('result')}
+$('startBtn').addEventListener('click',begin);$('submitBtn').addEventListener('click',()=>{if(buttonAction==='next')nextMission();else submit()});$('hintBtn').addEventListener('click',useHint);$('retryBtn').addEventListener('click',()=>{buttonAction='submit';missions.forEach(m=>delete m.hinted);begin()});$('answer').addEventListener('keydown',e=>{if(e.key==='Enter')submit()});
+})();
+</script>
+</body></html>
